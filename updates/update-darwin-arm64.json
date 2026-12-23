@@ -1,30 +1,30 @@
 {
-  "version": "0.6.6",
-  "notes": "### Added\n\n- **Repeat reminder**: 30 min interval option.\n- **Restart Focus**: start a new Focus segment from 0:00 from the tray menu, Edge Pulse right-click menu, or Settings (icon button with hover label).",
-  "date": "2026-12-01T01:57:29Z",
-  "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.6-darwin-arm64.tar.gz",
-  "size": 9388378,
-  "signature": "KtHRJomH/39ysF2v7C3gVR1pyVWcBXH5T3A8tSGfWFYy5/fyaWRHe0fnZ7TpVKGMpeXcY9d92JN8GY1NfuNfCw==",
+  "version": "0.6.7",
+  "notes": "### Added\n\n- **Restart Focus**: the full-screen break prompt now includes Restart Focus, so you can start a new Focus segment from 0:00 without dismissing the reminder first.",
+  "date": "2026-12-23T04:08:31Z",
+  "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.7-darwin-arm64.tar.gz",
+  "size": 9388846,
+  "signature": "b6K8BQmvemvhgDNI+egNA9fAcYyMrqEE3+oPCvFF9j3nh1gJdcSjYNQwhCfCFIvdaWerJA3TFnuL/0H3fKCaBQ==",
   "deltas": [
     {
-      "from": "0.6.5",
-      "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.5-to-0.6.6-darwin-arm64.delta",
-      "size": 501895,
-      "signature": "6HvNcGiHE6x3djTn69/xkQD+bo7bdltZBOewnC2uOADk4E2Yg+O74Gl0SAsm3mE5sK2KJUpUQIuyAuQ6h7C2BQ=="
+      "from": "0.6.6",
+      "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.6-to-0.6.7-darwin-arm64.delta",
+      "size": 255205,
+      "signature": "fnFve81LrrDlP/+O0McEXn4nSNpl8zF2aSHgcBYa52bKuuAmkOB6FDZ9X0CcN2aWYjyfO0b5Ha9v6iP05arQBg=="
     }
   ],
   "previous": [
+    {
+      "version": "0.6.6",
+      "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.6-darwin-arm64.tar.gz",
+      "size": 9388378,
+      "signature": "KtHRJomH/39ysF2v7C3gVR1pyVWcBXH5T3A8tSGfWFYy5/fyaWRHe0fnZ7TpVKGMpeXcY9d92JN8GY1NfuNfCw=="
+    },
     {
       "version": "0.6.5",
       "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.5-darwin-arm64.tar.gz",
       "size": 9384778,
       "signature": "cRiRZHLMz5wB7IR1dRyGfBNb/EpBZcoPXUxnvr6G1Hw3y78Mxhf0R737xnqn9sssKHHEmd0UMba+VTm+a3OiBA=="
-    },
-    {
-      "version": "0.6.4",
-      "url": "https://hiyali.github.io/time-to-stand-releases/updates/time-to-stand-0.6.4-darwin-arm64.tar.gz",
-      "size": 9379094,
-      "signature": "IG+6u2CQcqcmTPxPyeXpaxvA/VuWLgRmpud/g7C7MmKYPrQyfPDFjQReWeGStQ9Wkhkx6BKNxKMehvGjCrrjAA=="
     }
   ]
 }
